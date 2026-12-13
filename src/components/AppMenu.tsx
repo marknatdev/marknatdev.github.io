@@ -15,11 +15,6 @@ const APPS: { name: { en: string; th: string }; note: { en: string; th: string }
     href: 'https://marknatdev.github.io/anime-guess/queue-host.html',
   },
   {
-    name: { en: 'MindfulBook', th: 'MindfulBook' },
-    note: { en: 'Anti-cyberbullying AI social testbed', th: 'ทดสอบ AI ป้องกันการกลั่นแกล้งออนไลน์' },
-    href: 'https://marknatdev.github.io/mindfulbook',
-  },
-  {
     name: { en: 'StudyForge', th: 'StudyForge' },
     note: { en: 'AI exam study planner', th: 'จัดตารางเตรียมสอบด้วย AI' },
     href: 'https://study-plan-ebon.vercel.app',
