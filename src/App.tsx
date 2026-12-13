@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { Language, PROFILE_LINKS } from './data/portfolioData';
 import { CommandPalette } from './components/CommandPalette';
+import { AppMenu } from './components/AppMenu';
 
 interface WorkItem {
   id: string;
@@ -465,7 +466,7 @@ export function App() {
           STICKY HEADER (exact folio-hazel-nu.vercel.app structure)
       ========================================== */}
       <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur">
-        <div className="mx-auto grid max-w-screen-2xl grid-cols-2 items-center gap-4 px-5 py-4 md:grid-cols-4 md:px-8">
+        <div className="mx-auto grid max-w-screen-2xl grid-cols-[1fr_auto] items-center gap-4 px-5 py-4 md:grid-cols-4 md:px-8">
           <a href="#top" className="flex flex-col leading-tight">
             <span className="text-sm font-medium">Mark (marknatdev)</span>
             <span className="text-sm text-muted-foreground">
@@ -500,7 +501,7 @@ export function App() {
             </ul>
           </nav>
 
-          <div className="flex items-center justify-end gap-3 font-mono text-xs text-muted-foreground">
+          <div className="flex items-center justify-end gap-3 whitespace-nowrap font-mono text-xs text-muted-foreground">
             <button
               onClick={() => setLang(lang === 'en' ? 'th' : 'en')}
               className="px-2 py-0.5 rounded-sm bg-secondary text-secondary-foreground hover:bg-accent hover:text-card transition-colors"
@@ -517,6 +518,7 @@ export function App() {
             </button>
             <span className="hidden sm:inline">Trang, TH</span>
             <time>{localTime}</time>
+            <AppMenu lang={lang} />
           </div>
         </div>
 
