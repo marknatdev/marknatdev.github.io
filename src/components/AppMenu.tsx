@@ -15,6 +15,11 @@ const APPS: { name: { en: string; th: string }; note: { en: string; th: string }
     href: 'https://marknatdev.github.io/anime-guess/queue-host.html',
   },
   {
+    name: { en: 'SOLARIS DJ', th: 'SOLARIS DJ' },
+    note: { en: 'Rhythm DJ game on a 3D festival stage', th: 'เกมดีเจจังหวะบนเวทีเฟสติวัล 3D' },
+    href: 'https://marknatdev.github.io/dj-game/',
+  },
+  {
     name: { en: 'StudyForge', th: 'StudyForge' },
     note: { en: 'AI exam study planner', th: 'จัดตารางเตรียมสอบด้วย AI' },
     href: 'https://study-plan-ebon.vercel.app',
